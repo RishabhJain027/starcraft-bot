@@ -1,0 +1,12 @@
+[package]
+name = "starcraft-bot"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+bwapi = { path = "../bwapi-rs" }
+bwapi-sys = { path = "../bwapi-sys" }
+

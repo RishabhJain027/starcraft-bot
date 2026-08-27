@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "bwapi-sys",
+    "bwapi-rs",
+    "starcraft-bot",
+]
+resolver = "2"
